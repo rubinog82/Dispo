@@ -2187,6 +2187,12 @@ html,body{height:100%;height:100dvh;margin:0!important;padding:0!important;overf
 #haberling-dispo-concept .hb-week-vehicle{color:#2c537d;background:#e8f0fb}
 #haberling-dispo-concept .hb-week-empty,#haberling-dispo-concept .hb-week-no-demand{font-size:14px;color:#667b94;line-height:1.5;padding:9px 3px;margin:0}
 @media(max-width:760px){#haberling-dispo-concept .hb-week-toolbar{align-items:flex-start}#haberling-dispo-concept .hb-week-toolbar&gt;span{max-width:160px;font-size:12px}#haberling-dispo-concept .hb-view-switch button{padding:4px 10px}}
+
+#haberling-dispo-concept .hb-week-order[draggable=true]{cursor:grab}
+#haberling-dispo-concept .hb-week-order[draggable=true]:active{cursor:grabbing}
+#haberling-dispo-concept .hb-week-order[aria-grabbed=true]{opacity:.45}
+#haberling-dispo-concept .hb-week-day[data-week-drop-state=valid]{outline:3px solid #2874c9;outline-offset:-3px;background:#e1edff}
+#haberling-dispo-concept .hb-week-day[data-week-drop-state=invalid]{outline:2px dashed #a9b8cb;outline-offset:-2px}
 &lt;/style&gt;
   &lt;div class=&quot;hb-top&quot;&gt;&lt;div class=&quot;hb-brand&quot;&gt;&lt;img src=&quot;data:image/png;base64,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&quot; alt=&quot;Haberling&quot;&gt;&lt;/div&gt;&lt;div class=&quot;hb-top-tools&quot;&gt;&lt;button type=&quot;button&quot; id=&quot;hb-nav-toggle&quot; class=&quot;hb-icon-button&quot; data-toggle-nav=&quot;true&quot; aria-controls=&quot;hb-main-navigation&quot; aria-label=&quot;Navigation ein- oder ausklappen&quot; title=&quot;Navigation ein- oder ausklappen&quot;&gt;&lt;svg class=&quot;hb-icon&quot; viewBox=&quot;0 0 24 24&quot; aria-hidden=&quot;true&quot;&gt;&lt;path d=&quot;M3 3h18v18H3z M8 3v18&quot;/&gt;&lt;/svg&gt;&lt;/button&gt;&lt;span class=&quot;hb-caption&quot;&gt;Kapazitätsverwaltung&lt;/span&gt;&lt;div class=&quot;hb-top-right&quot;&gt;&lt;span class=&quot;hb-demo&quot;&gt;Vorschau · fiktive Daten&lt;/span&gt;&lt;span&gt;Haberling&amp;nbsp; &lt;svg class=&quot;hb-icon&quot; viewBox=&quot;0 0 24 24&quot; aria-hidden=&quot;true&quot;&gt;&lt;path d=&quot;M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18 M8 19v-2a4 4 0 0 1 8 0v2 M12 6a3 3 0 1 0 0 6 3 3 0 0 0 0-6&quot;/&gt;&lt;/svg&gt;&lt;/span&gt;&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;
   &lt;div class=&quot;hb-shell&quot;&gt;&lt;aside id=&quot;hb-main-navigation&quot; class=&quot;hb-nav&quot; aria-label=&quot;Hauptnavigation&quot;&gt;&lt;div class=&quot;hb-nav-item &quot; title=&quot;Dashboard&quot;&gt;&lt;svg class=&quot;hb-icon&quot; viewBox=&quot;0 0 24 24&quot; aria-hidden=&quot;true&quot;&gt;&lt;path d=&quot;M3 3h7v7H3z M14 3h7v7h-7z M3 14h7v7H3z M14 14h7v7h-7z&quot;/&gt;&lt;/svg&gt;&lt;span&gt;Dashboard&lt;/span&gt;&lt;/div&gt;&lt;div class=&quot;hb-nav-item &quot; title=&quot;ToDo-Liste&quot;&gt;&lt;svg class=&quot;hb-icon&quot; viewBox=&quot;0 0 24 24&quot; aria-hidden=&quot;true&quot;&gt;&lt;path d=&quot;M4 12l5 5L20 5 M20 13v7H3V3h12&quot;/&gt;&lt;/svg&gt;&lt;span&gt;ToDo-Liste&lt;/span&gt;&lt;/div&gt;&lt;div class=&quot;hb-nav-item &quot; title=&quot;Tourenplanung&quot;&gt;&lt;svg class=&quot;hb-icon&quot; viewBox=&quot;0 0 24 24&quot; aria-hidden=&quot;true&quot;&gt;&lt;path d=&quot;M5 5h8a4 4 0 0 1 0 8H9a4 4 0 0 0 0 8h10 M5 2v6 M19 18v5&quot;/&gt;&lt;/svg&gt;&lt;span&gt;Tourenplanung&lt;/span&gt;&lt;/div&gt;&lt;div class=&quot;hb-nav-item &quot; title=&quot;Belege&quot;&gt;&lt;svg class=&quot;hb-icon&quot; viewBox=&quot;0 0 24 24&quot; aria-hidden=&quot;true&quot;&gt;&lt;path d=&quot;M6 3h9l4 4v14H6z M14 3v5h5 M9 12h7 M9 16h7&quot;/&gt;&lt;/svg&gt;&lt;span&gt;Belege&lt;/span&gt;&lt;/div&gt;&lt;div class=&quot;hb-nav-item hb-nav-parent&quot; title=&quot;Kapazitätsverwaltung&quot;&gt;&lt;svg class=&quot;hb-icon&quot; viewBox=&quot;0 0 24 24&quot; aria-hidden=&quot;true&quot;&gt;&lt;path d=&quot;M3 6h11v11H3z M14 10h4l3 4v3h-7 M7 17a2 2 0 1 0 0 .1 M18 17a2 2 0 1 0 0 .1&quot;/&gt;&lt;/svg&gt;&lt;span&gt;Kapazitätsverwaltung&lt;/span&gt;&lt;/div&gt;&lt;div class=&quot;hb-nav-item hb-active hb-nav-sub&quot; title=&quot;Disposition&quot;&gt;&lt;svg class=&quot;hb-icon&quot; viewBox=&quot;0 0 24 24&quot; aria-hidden=&quot;true&quot;&gt;&lt;path d=&quot;M16 21v-3a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v3 M9 3a4 4 0 1 0 0 8 4 4 0 0 0 0-8 M22 21v-3a4 4 0 0 0-3-4 M17 3a4 4 0 0 1 0 8&quot;/&gt;&lt;/svg&gt;&lt;span&gt;Disposition&lt;/span&gt;&lt;/div&gt;&lt;div class=&quot;hb-nav-item &quot; title=&quot;Stammdaten&quot;&gt;&lt;svg class=&quot;hb-icon&quot; viewBox=&quot;0 0 24 24&quot; aria-hidden=&quot;true&quot;&gt;&lt;path d=&quot;M20 5c0 4-16 4-16 0s16-4 16 0v14c0 4-16 4-16 0V5 M4 12c0 4 16 4 16 0&quot;/&gt;&lt;/svg&gt;&lt;span&gt;Stammdaten&lt;/span&gt;&lt;/div&gt;&lt;div class=&quot;hb-nav-item &quot; title=&quot;Administration&quot;&gt;&lt;svg class=&quot;hb-icon&quot; viewBox=&quot;0 0 24 24&quot; aria-hidden=&quot;true&quot;&gt;&lt;path d=&quot;M12 8a4 4 0 1 0 0 8 4 4 0 0 0 0-8 M10 2h4l1 4 4 1 3 3-2 3 1 4-3 3-4-1-3 2-3-3 1-4-2-3 3-3 4-1z&quot;/&gt;&lt;/svg&gt;&lt;span&gt;Administration&lt;/span&gt;&lt;/div&gt;&lt;div class=&quot;hb-nav-foot&quot;&gt;Disposition · Vorschau&lt;/div&gt;&lt;/aside&gt;
@@ -2194,7 +2200,7 @@ html,body{height:100%;height:100dvh;margin:0!important;padding:0!important;overf
       &lt;div class=&quot;hb-heading&quot;&gt;&lt;div&gt;&lt;h2&gt;&lt;svg class=&quot;hb-icon&quot; viewBox=&quot;0 0 24 24&quot; aria-hidden=&quot;true&quot;&gt;&lt;path d=&quot;M5 5h8a4 4 0 0 1 0 8H9a4 4 0 0 0 0 8h10 M5 2v6 M19 18v5&quot;/&gt;&lt;/svg&gt;Disposition&lt;/h2&gt;&lt;p class=&quot;hb-page-subtitle&quot;&gt;Personal und Fahrzeuge den Aufträgen zuordnen&lt;/p&gt;&lt;/div&gt;&lt;button type=&quot;button&quot; id=&quot;hb-details-toggle&quot; class=&quot;hb-filter hb-details-toggle&quot; data-toggle-details=&quot;true&quot; aria-expanded=&quot;true&quot; aria-controls=&quot;hb-details-panel&quot;&gt;&lt;svg class=&quot;hb-icon&quot; viewBox=&quot;0 0 24 24&quot; aria-hidden=&quot;true&quot;&gt;&lt;path d=&quot;M3 3h18v18H3z M14 3v18 M6 7h5 M6 11h5&quot;/&gt;&lt;/svg&gt; Auftragsdetails&lt;/button&gt;&lt;/div&gt;
       &lt;div class=&quot;hb-daybar&quot;&gt;&lt;div class=&quot;hb-day-controls&quot; aria-label=&quot;Tag wechseln&quot;&gt;&lt;span class=&quot;hb-day-title&quot;&gt;Planungstag&lt;/span&gt;&lt;label class=&quot;hb-day-label&quot;&gt;&lt;span id=&quot;hb-weekday&quot;&gt;&lt;/span&gt;&lt;input type=&quot;date&quot; id=&quot;hb-day&quot; min=&quot;1900-01-01&quot; max=&quot;2100-12-31&quot; aria-label=&quot;Tag im Kalender auswählen&quot;&gt;&lt;/label&gt;&lt;button type=&quot;button&quot; data-day-shift=&quot;-1&quot; aria-label=&quot;Vorheriger Tag&quot; title=&quot;Vorheriger Tag&quot;&gt;‹&lt;/button&gt;&lt;button type=&quot;button&quot; data-day-shift=&quot;1&quot; aria-label=&quot;Nächster Tag&quot; title=&quot;Nächster Tag&quot;&gt;›&lt;/button&gt;&lt;/div&gt;&lt;div class=&quot;hb-view-switch&quot; role=&quot;group&quot; aria-label=&quot;Planungsansicht&quot;&gt;&lt;button type=&quot;button&quot; data-planning-view=&quot;day&quot; aria-pressed=&quot;true&quot;&gt;Tag&lt;/button&gt;&lt;button type=&quot;button&quot; data-planning-view=&quot;week&quot; aria-pressed=&quot;false&quot;&gt;Woche&lt;/button&gt;&lt;/div&gt;&lt;div id=&quot;hb-day-summary&quot; class=&quot;hb-summary&quot; aria-live=&quot;polite&quot;&gt;&lt;/div&gt;&lt;/div&gt;
 &lt;div id=&quot;hb-notice&quot; class=&quot;hb-notice hb-global-notice&quot; role=&quot;status&quot; aria-live=&quot;polite&quot;&gt;&lt;/div&gt;
-      &lt;section id=&quot;hb-week-view&quot; class=&quot;hb-week-view&quot; aria-label=&quot;Wochenansicht Montag bis Freitag&quot; hidden&gt;&lt;div class=&quot;hb-week-toolbar&quot;&gt;&lt;div&gt;&lt;h3&gt;Wochenübersicht&lt;/h3&gt;&lt;p id=&quot;hb-week-range&quot;&gt;&lt;/p&gt;&lt;/div&gt;&lt;span&gt;Kapazitätsbedarf je Auftrag · Klicken öffnet die Tagesansicht&lt;/span&gt;&lt;/div&gt;&lt;div class=&quot;hb-week-scroll&quot;&gt;&lt;div id=&quot;hb-week-grid&quot; class=&quot;hb-week-grid&quot;&gt;&lt;/div&gt;&lt;/div&gt;&lt;/section&gt;
+      &lt;section id=&quot;hb-week-view&quot; class=&quot;hb-week-view&quot; aria-label=&quot;Wochenansicht Montag bis Freitag&quot; hidden&gt;&lt;div class=&quot;hb-week-toolbar&quot;&gt;&lt;div&gt;&lt;h3&gt;Wochenübersicht&lt;/h3&gt;&lt;p id=&quot;hb-week-range&quot;&gt;&lt;/p&gt;&lt;/div&gt;&lt;span&gt;Aufträge auf einen anderen Tag ziehen · Klicken öffnet die Tagesansicht&lt;/span&gt;&lt;/div&gt;&lt;div class=&quot;hb-week-scroll&quot;&gt;&lt;div id=&quot;hb-week-grid&quot; class=&quot;hb-week-grid&quot;&gt;&lt;/div&gt;&lt;/div&gt;&lt;/section&gt;
       &lt;div class=&quot;hb-board&quot;&gt;
         &lt;section class=&quot;hb-panel&quot; aria-label=&quot;Ressourcen zuordnen&quot; data-return-resource=&quot;true&quot;&gt;
           &lt;div class=&quot;hb-panel-head&quot;&gt;&lt;svg class=&quot;hb-icon&quot; viewBox=&quot;0 0 24 24&quot; aria-hidden=&quot;true&quot;&gt;&lt;path d=&quot;M16 21v-3a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v3 M9 3a4 4 0 1 0 0 8 4 4 0 0 0 0-8 M22 21v-3a4 4 0 0 0-3-4 M17 3a4 4 0 0 1 0 8&quot;/&gt;&lt;/svg&gt; Ressourcen&lt;/div&gt;
@@ -2348,7 +2354,7 @@ html,body{height:100%;height:100dvh;margin:0!important;padding:0!important;overf
     }
     const resourceStatuses=readResourceStatuses();
     let privateWriteQueue=Promise.resolve();
-    const privateStorageKeys={haberlingResourceStatuses:&#x27;haberling-dispo-resource-status-v1&#x27;,haberlingTemporaryWorkers:&#x27;haberling-dispo-temporary-workers-v1&#x27;,haberlingWorkingOrdersV1:&#x27;haberling-dispo-working-orders-v1&#x27;};
+    const privateStorageKeys={haberlingResourceStatuses:&#x27;haberling-dispo-resource-status-v1&#x27;,haberlingTemporaryWorkers:&#x27;haberling-dispo-temporary-workers-v1&#x27;,haberlingWorkingOrdersV1:&#x27;haberling-dispo-working-orders-v1&#x27;,haberlingOrderMovesV1:&#x27;haberling-dispo-order-moves-v1&#x27;};
     function persistPrivateFields(fields){
       const snapshot=JSON.parse(JSON.stringify(fields));
       const write=async()=&gt;{
@@ -2367,6 +2373,21 @@ html,body{height:100%;height:100dvh;margin:0!important;padding:0!important;overf
     const temporaryPerson=id=&gt;!!people.find(p=&gt;p.id===id)?.temporary;
     const staffPeople=o=&gt;o.people.filter(p=&gt;!temporaryPerson(p.id));
     const agencyPeople=o=&gt;o.people.filter(p=&gt;temporaryPerson(p.id));
+    function loadOrderMoves(){
+      let raw=null;
+      try{raw=globalThis.openai?.widgetState?.privateContent?.haberlingOrderMovesV1??null;}catch{}
+      if(raw===null){try{raw=JSON.parse(globalThis.localStorage?.getItem(privateStorageKeys.haberlingOrderMovesV1)||&#x27;null&#x27;);}catch{}}
+      const clean={};if(!raw||typeof raw!==&#x27;object&#x27;||Array.isArray(raw))return clean;
+      for(const [id,move] of Object.entries(raw)){
+        if(!/^P26-\d{4}$|^F-\d+$/.test(id)||!validDate(move?.from)||!validDate(move?.to))continue;
+        let order=null;
+        for(const list of Object.values(dayOrders)){const index=list.findIndex(o=&gt;o.id===id);if(index&gt;=0){order=list.splice(index,1)[0];break;}}
+        if(order)(dayOrders[move.to]||(dayOrders[move.to]=[])).push(order);
+        if(order||/^F-\d+$/.test(id))clean[id]={from:move.from,to:move.to};
+      }
+      return clean;
+    }
+    const orderMoves=loadOrderMoves();
     function loadWorkingOrders(){
       let raw=null;
       try{raw=globalThis.openai?.widgetState?.privateContent?.haberlingWorkingOrdersV1??null;}catch{}
@@ -2375,6 +2396,7 @@ html,body{height:100%;height:100dvh;margin:0!important;padding:0!important;overf
       for(const record of Object.values(raw)){
         if(!record||!validDate(record.day)||!record.order||typeof record.order!==&#x27;object&#x27;)continue;
         const saved=record.order,id=saved.id;
+        if(orderMoves[id]&amp;&amp;record.day!==orderMoves[id].to)continue;
         if(typeof id!==&#x27;string&#x27;||!/^P26-\d{4}$|^F-\d+$/.test(id)||!Array.isArray(saved.people)||!validWorkMinutes(saved.workDurationMinutes??null))continue;
         const list=dayOrders[record.day]||(dayOrders[record.day]=[]),index=list.findIndex(o=&gt;o.id===id),base=list[index];
         if(!base&amp;&amp;!(saved.free===true&amp;&amp;/^F-\d+$/.test(id)&amp;&amp;typeof saved.customer===&#x27;string&#x27;))continue;
@@ -2398,6 +2420,8 @@ html,body{height:100%;height:100dvh;margin:0!important;padding:0!important;overf
       return clean;
     }
     const workingOrders=loadWorkingOrders();
+    orders=dayOrders[activeDay]||(dayOrders[activeDay]=[]);
+    if(!orders.some(o=&gt;o.id===selected))selected=orders[0]?.id||null;
     let lastWorkingOrders=JSON.stringify(workingOrders),workingSavePromise=Promise.resolve(true);
     function syncWorkingOrders(){
       for(const [day,list] of Object.entries(dayOrders))for(const o of list){
@@ -2407,7 +2431,7 @@ html,body{height:100%;height:100dvh;margin:0!important;padding:0!important;overf
       }
       const serialized=JSON.stringify(workingOrders);if(serialized===lastWorkingOrders)return workingSavePromise;
       lastWorkingOrders=serialized;
-      workingSavePromise=persistPrivateFields({haberlingWorkingOrdersV1:workingOrders});
+      workingSavePromise=persistPrivateFields({haberlingWorkingOrdersV1:workingOrders,haberlingOrderMovesV1:orderMoves});
       void workingSavePromise.then(saved=&gt;{
         if(!saved)$(&#x27;#hb-notice&#x27;).textContent+=&#x27; Arbeitszeiten können in diesem Browser nicht dauerhaft gespeichert werden.&#x27;;
       });
@@ -2639,6 +2663,31 @@ html,body{height:100%;height:100dvh;margin:0!important;padding:0!important;overf
       return html+&#x27;&lt;div class=&quot;hb-capacity-extra&quot; data-drop-order=&quot;&#x27;+o.id+&#x27;&quot; data-drop-kind=&quot;&#x27;+k+&#x27;&quot;&gt;+ &#x27;+(group===&#x27;agency&#x27;?&#x27;Zeitarbeiter hinzufügen&#x27;:isPeople?&#x27;Personal zusätzlich möglich&#x27;:&#x27;Fahrzeug zusätzlich möglich&#x27;)+&#x27;&lt;/div&gt;&#x27;;
     }
 
+    let weekMoving=null,weekClickBlockedUntil=0;
+    function clearWeekDrag(){
+      weekMoving=null;root.classList.remove(&#x27;hb-week-dragging&#x27;);
+      root.querySelectorAll(&#x27;[data-week-drop-state]&#x27;).forEach(el=&gt;el.removeAttribute(&#x27;data-week-drop-state&#x27;));
+      root.querySelectorAll(&#x27;.hb-week-order[aria-grabbed]&#x27;).forEach(el=&gt;el.removeAttribute(&#x27;aria-grabbed&#x27;));
+    }
+    async function moveWeekOrder(targetDay){
+      const move=weekMoving;
+      if(!move||!validDate(targetDay)||planningView!==&#x27;week&#x27;){clearWeekDrag();return false;}
+      const list=dayOrders[move.day],index=list?.findIndex(o=&gt;o.id===move.id)??-1;
+      if(index&lt;0||targetDay===move.day){clearWeekDrag();return false;}
+      const order=list[index],target=dayOrders[targetDay]||(dayOrders[targetDay]=[]);
+      if(target.some(o=&gt;o.id===order.id)){clearWeekDrag();return false;}
+      list.splice(index,1);target.push(order);
+      orderMoves[order.id]={from:orderMoves[order.id]?.from||move.day,to:targetDay};
+      for(const [key,record] of Object.entries(workingOrders))if(record.order?.id===order.id)delete workingOrders[key];
+      workingOrders[targetDay+&#x27;|&#x27;+order.id]={day:targetDay,order:JSON.parse(JSON.stringify(order))};
+      activeDay=targetDay;orders=target;selected=order.id;detailOrderId=null;
+      clearWeekDrag();render();
+      $(&#x27;#hb-notice&#x27;).textContent=order.customer+&#x27; auf &#x27;+weekDateLabel(targetDay)+&#x27; verschoben. Wird gespeichert …&#x27;;
+      const saved=await workingSavePromise;
+      $(&#x27;#hb-notice&#x27;).textContent=order.customer+&#x27; von &#x27;+weekDateLabel(move.day)+&#x27; auf &#x27;+weekDateLabel(targetDay)+&#x27; verschoben.&#x27;+(saved?&#x27;&#x27;:&#x27; Speichern nicht möglich; Änderung gilt nur in diesem Tab.&#x27;);
+      return true;
+    }
+
     let planningView=&#x27;day&#x27;;
     const dateOffset=(day,offset)=&gt;{const date=new Date(day+&#x27;T12:00:00Z&#x27;);date.setUTCDate(date.getUTCDate()+offset);return date.toISOString().slice(0,10);};
     function weekDates(day){const weekday=new Date(day+&#x27;T12:00:00Z&#x27;).getUTCDay();const monday=dateOffset(day,-((weekday+6)%7));return Array.from({length:5},(_,i)=&gt;dateOffset(monday,i));}
@@ -2654,7 +2703,7 @@ html,body{height:100%;height:100dvh;margin:0!important;padding:0!important;overf
       $(&#x27;#hb-week-grid&#x27;).innerHTML=dates.map(day=&gt;{
         const list=(dayOrders[day]||[]).slice().sort((a,b)=&gt;(a.start??24)-(b.start??24)||a.customer.localeCompare(b.customer,&#x27;de-DE&#x27;));
         const weekday=new Intl.DateTimeFormat(&#x27;de-DE&#x27;,{weekday:&#x27;long&#x27;,timeZone:&#x27;UTC&#x27;}).format(new Date(day+&#x27;T12:00:00Z&#x27;));
-        return &#x27;&lt;section class=&quot;hb-week-day&#x27;+(day===today?&#x27; hb-week-today&#x27;:&#x27;&#x27;)+&#x27;&quot; aria-label=&quot;&#x27;+weekday+&#x27; &#x27;+weekDateLabel(day)+&#x27;&quot;&gt;&lt;header class=&quot;hb-week-day-header&quot;&gt;&lt;button type=&quot;button&quot; data-open-week-day=&quot;&#x27;+day+&#x27;&quot; title=&quot;Tagesansicht öffnen&quot;&gt;&lt;strong&gt;&#x27;+weekday+&#x27;&lt;/strong&gt;&lt;span&gt;&#x27;+weekDateLabel(day)+&#x27;&lt;/span&gt;&lt;/button&gt;&lt;small&gt;&#x27;+list.length+&#x27; &#x27;+(list.length===1?&#x27;Auftrag&#x27;:&#x27;Aufträge&#x27;)+&#x27;&lt;/small&gt;&lt;/header&gt;&lt;div class=&quot;hb-week-day-orders&quot;&gt;&#x27;+(list.map(order=&gt;&#x27;&lt;button type=&quot;button&quot; class=&quot;hb-week-order&quot; data-week-order=&quot;&#x27;+order.id+&#x27;&quot; data-week-order-day=&quot;&#x27;+day+&#x27;&quot; title=&quot;Auftrag in der Tagesansicht öffnen&quot;&gt;&lt;strong class=&quot;hb-week-customer&quot;&gt;&#x27;+escapeHTML(order.customer)+&#x27;&lt;/strong&gt;&lt;span class=&quot;hb-week-capacities&quot;&gt;&#x27;+weeklyCapacityHTML(order)+&#x27;&lt;/span&gt;&lt;/button&gt;&#x27;).join(&#x27;&#x27;)||&#x27;&lt;p class=&quot;hb-week-empty&quot;&gt;Keine Aufträge&lt;/p&gt;&#x27;)+&#x27;&lt;/div&gt;&lt;/section&gt;&#x27;;
+        return &#x27;&lt;section class=&quot;hb-week-day&#x27;+(day===today?&#x27; hb-week-today&#x27;:&#x27;&#x27;)+&#x27;&quot; data-week-drop-day=&quot;&#x27;+day+&#x27;&quot; aria-label=&quot;&#x27;+weekday+&#x27; &#x27;+weekDateLabel(day)+&#x27;&quot;&gt;&lt;header class=&quot;hb-week-day-header&quot;&gt;&lt;button type=&quot;button&quot; data-open-week-day=&quot;&#x27;+day+&#x27;&quot; title=&quot;Tagesansicht öffnen&quot;&gt;&lt;strong&gt;&#x27;+weekday+&#x27;&lt;/strong&gt;&lt;span&gt;&#x27;+weekDateLabel(day)+&#x27;&lt;/span&gt;&lt;/button&gt;&lt;small&gt;&#x27;+list.length+&#x27; &#x27;+(list.length===1?&#x27;Auftrag&#x27;:&#x27;Aufträge&#x27;)+&#x27;&lt;/small&gt;&lt;/header&gt;&lt;div class=&quot;hb-week-day-orders&quot;&gt;&#x27;+(list.map(order=&gt;&#x27;&lt;button type=&quot;button&quot; class=&quot;hb-week-order&quot; draggable=&quot;true&quot; data-week-order=&quot;&#x27;+order.id+&#x27;&quot; data-week-order-day=&quot;&#x27;+day+&#x27;&quot; title=&quot;Auf einen anderen Tag ziehen · Klicken öffnet die Tagesansicht&quot;&gt;&lt;strong class=&quot;hb-week-customer&quot;&gt;&#x27;+escapeHTML(order.customer)+&#x27;&lt;/strong&gt;&lt;span class=&quot;hb-week-capacities&quot;&gt;&#x27;+weeklyCapacityHTML(order)+&#x27;&lt;/span&gt;&lt;/button&gt;&#x27;).join(&#x27;&#x27;)||&#x27;&lt;p class=&quot;hb-week-empty&quot;&gt;Keine Aufträge&lt;/p&gt;&#x27;)+&#x27;&lt;/div&gt;&lt;/section&gt;&#x27;;
       }).join(&#x27;&#x27;);
       if(planningView===&#x27;week&#x27;)$(&#x27;#hb-day-summary&#x27;).innerHTML=&#x27;&lt;span&gt;&lt;strong&gt;&#x27;+all.length+&#x27;&lt;/strong&gt; Aufträge in dieser Woche&lt;/span&gt;&#x27;;
     }
@@ -2814,6 +2863,12 @@ html,body{height:100%;height:100dvh;margin:0!important;padding:0!important;overf
       if(e.target.id===&#x27;hb-new-form&#x27;)return saveNewOrder(e);
     });
     root.addEventListener(&#x27;dragstart&#x27;,e=&gt;{
+      const card=e.target.closest(&#x27;[data-week-order]&#x27;);
+      if(card&amp;&amp;planningView===&#x27;week&#x27;){
+        clearMove();weekMoving={id:card.dataset.weekOrder,day:card.dataset.weekOrderDay};weekClickBlockedUntil=Date.now()+400;
+        e.dataTransfer.effectAllowed=&#x27;move&#x27;;e.dataTransfer.setData(&#x27;text/plain&#x27;,JSON.stringify({order:weekMoving}));
+        root.classList.add(&#x27;hb-week-dragging&#x27;);card.setAttribute(&#x27;aria-grabbed&#x27;,&#x27;true&#x27;);return;
+      }
       const token=e.target.closest(&#x27;[data-drag-person], [data-drag-vehicle]&#x27;);if(!token)return;
       moving=tokenMove(token);
       if(!moving.source){
@@ -2825,6 +2880,12 @@ html,body{height:100%;height:100dvh;margin:0!important;padding:0!important;overf
       $(&#x27;#hb-notice&#x27;).textContent=moveLabel()+(moving.source?&#x27; verschieben oder links ablegen, um nur diese Zuordnung zu entfernen.&#x27;:&#x27; zuordnen: auf Zielauftrag ablegen.&#x27;);
     });
     root.addEventListener(&#x27;dragover&#x27;,e=&gt;{
+      if(weekMoving){
+        const day=e.target.closest(&#x27;[data-week-drop-day]&#x27;);if(!day)return;
+        e.preventDefault();const valid=validDate(day.dataset.weekDropDay)&amp;&amp;day.dataset.weekDropDay!==weekMoving.day;
+        e.dataTransfer.dropEffect=valid?&#x27;move&#x27;:&#x27;none&#x27;;root.querySelectorAll(&#x27;[data-week-drop-state]&#x27;).forEach(el=&gt;el.removeAttribute(&#x27;data-week-drop-state&#x27;));
+        day.setAttribute(&#x27;data-week-drop-state&#x27;,valid?&#x27;valid&#x27;:&#x27;invalid&#x27;);return;
+      }
       const pool=e.target.closest(&#x27;[data-return-resource]&#x27;);
       if(pool&amp;&amp;moving){
         e.preventDefault();const valid=!!returnResourcePlan();e.dataTransfer.dropEffect=valid?&#x27;move&#x27;:&#x27;none&#x27;;
@@ -2838,20 +2899,22 @@ html,body{height:100%;height:100dvh;margin:0!important;padding:0!important;overf
       row.setAttribute(&#x27;data-drop-state&#x27;,plan.error?&#x27;invalid&#x27;:&#x27;valid&#x27;);
     });
     root.addEventListener(&#x27;dragleave&#x27;,e=&gt;{
+      if(weekMoving){const day=e.target.closest(&#x27;[data-week-drop-day]&#x27;);if(day&amp;&amp;(!e.relatedTarget||!day.contains(e.relatedTarget)))day.removeAttribute(&#x27;data-week-drop-state&#x27;);return;}
       const row=e.target.closest(&#x27;[data-return-resource]&#x27;)||dropOrderElement(e.target);if(row&amp;&amp;(!e.relatedTarget||!row.contains(e.relatedTarget)))row.removeAttribute(&#x27;data-drop-state&#x27;);
     });
     root.addEventListener(&#x27;drop&#x27;,e=&gt;{
+      if(weekMoving){e.preventDefault();weekClickBlockedUntil=Date.now()+400;const day=e.target.closest(&#x27;[data-week-drop-day]&#x27;);if(day)void moveWeekOrder(day.dataset.weekDropDay);else clearWeekDrag();return;}
       if(e.target.closest(&#x27;[data-return-resource]&#x27;)&amp;&amp;moving){e.preventDefault();returnResource();return;}
       const row=dropOrderElement(e.target);if(!moving||!row)return;
       e.preventDefault();if(!moveResource(row.dataset.dropOrder))clearMove();
     });
-    root.addEventListener(&#x27;dragend&#x27;,()=&gt;{clearMove();});
-    root.addEventListener(&#x27;keydown&#x27;,e=&gt;{if(e.key===&#x27;Enter&#x27;&amp;&amp;e.target.dataset?.workPerson){e.preventDefault();savePersonWorkHours(e.target);return;}if(e.key===&#x27;Enter&#x27;&amp;&amp;e.target.dataset?.orderClock){e.preventDefault();applyOrderDuration(selected);return;}if((e.key===&#x27;Enter&#x27;||e.key===&#x27; &#x27;)&amp;&amp;e.target.matches?.(&#x27;tr[data-drop-order]&#x27;)){e.preventDefault();selected=e.target.dataset.dropOrder;render();$(&#x27;#hb-resources&#x27;).scrollTop=0;return;}if(e.key===&#x27;Escape&#x27;&amp;&amp;moving){clearMove();$(&#x27;#hb-notice&#x27;).textContent=&#x27;Verschieben abgebrochen.&#x27;;}});
+    root.addEventListener(&#x27;dragend&#x27;,()=&gt;{if(weekMoving)weekClickBlockedUntil=Date.now()+400;clearWeekDrag();clearMove();});
+    root.addEventListener(&#x27;keydown&#x27;,e=&gt;{if(e.key===&#x27;Escape&#x27;&amp;&amp;weekMoving){e.preventDefault();weekClickBlockedUntil=Date.now()+400;clearWeekDrag();$(&#x27;#hb-notice&#x27;).textContent=&#x27;Verschieben abgebrochen.&#x27;;return;}if(e.key===&#x27;Enter&#x27;&amp;&amp;e.target.dataset?.workPerson){e.preventDefault();savePersonWorkHours(e.target);return;}if(e.key===&#x27;Enter&#x27;&amp;&amp;e.target.dataset?.orderClock){e.preventDefault();applyOrderDuration(selected);return;}if((e.key===&#x27;Enter&#x27;||e.key===&#x27; &#x27;)&amp;&amp;e.target.matches?.(&#x27;tr[data-drop-order]&#x27;)){e.preventDefault();selected=e.target.dataset.dropOrder;render();$(&#x27;#hb-resources&#x27;).scrollTop=0;return;}if(e.key===&#x27;Escape&#x27;&amp;&amp;moving){clearMove();$(&#x27;#hb-notice&#x27;).textContent=&#x27;Verschieben abgebrochen.&#x27;;}});
     root.addEventListener(&#x27;click&#x27;,e=&gt;{
       const action=e.target.closest(&#x27;button&#x27;);
-      if(action?.dataset.planningView&amp;&amp;[&#x27;day&#x27;,&#x27;week&#x27;].includes(action.dataset.planningView)){clearMove();planningView=action.dataset.planningView;$(&#x27;#hb-notice&#x27;).textContent=&#x27;&#x27;;render();return;}
+      if(action?.dataset.planningView&amp;&amp;[&#x27;day&#x27;,&#x27;week&#x27;].includes(action.dataset.planningView)){clearWeekDrag();clearMove();planningView=action.dataset.planningView;$(&#x27;#hb-notice&#x27;).textContent=&#x27;&#x27;;render();return;}
       if(action?.dataset.openWeekDay){clearMove();openWeekDay(action.dataset.openWeekDay);return;}
-      if(action?.dataset.weekOrder){clearMove();openWeekDay(action.dataset.weekOrderDay,action.dataset.weekOrder);return;}
+      if(action?.dataset.weekOrder){if(Date.now()&lt;weekClickBlockedUntil)return;clearMove();openWeekDay(action.dataset.weekOrderDay,action.dataset.weekOrder);return;}
       if(action?.dataset.vehicleFilter&amp;&amp;[&#x27;all&#x27;,&#x27;trucks&#x27;,&#x27;vans35&#x27;,&#x27;sprinters&#x27;,&#x27;forklifts&#x27;].includes(action.dataset.vehicleFilter)){vehicleTypeFilter=action.dataset.vehicleFilter;renderResources(orders.find(o=&gt;o.id===selected));return;}
       if(action?.dataset.roleFilter&amp;&amp;[&#x27;all&#x27;,&#x27;drivers&#x27;,&#x27;helpers&#x27;].includes(action.dataset.roleFilter)){personnelRoleFilter=action.dataset.roleFilter;renderResources(orders.find(o=&gt;o.id===selected));return;}
       if(!action&amp;&amp;e.target.closest(&#x27;input, select, textarea&#x27;))return;
